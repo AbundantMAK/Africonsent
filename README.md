@@ -258,3 +258,8 @@ Tanzania, East Africa
 Built in Tanzania with a vision for responsible digital innovation.
 
 </div>
+
+## Live Demonstration
+
+Explore the functional prototype: https://africonsent.vercel.app/
+
